@@ -5,8 +5,8 @@ import type * as Preset from '@docusaurus/preset-classic';
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: 'Roshini Docs',
-  tagline: 'Exploring the various Niches in writing',
+  title: 'Rosh\'s Documentation Hub',
+  tagline: 'Learn. Write. Document.',
   favicon: 'img/favicon.ico',
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
